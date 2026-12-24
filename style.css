@@ -252,3 +252,47 @@ footer a:hover{text-decoration:underline}
   .card:hover,.btn:hover{transform:none}
   .card:hover .ph img,.gallery figure:hover img{transform:none}
 }
+
+/* ---------- native app shell (mobile) ---------- */
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:8px 6px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -8px 30px rgba(64,38,20,.08)}
+.bottom-nav a{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:#9a8a7c;font-size:11px;font-weight:600;padding:6px 2px;border-radius:14px;-webkit-tap-highlight-color:transparent;transition:color .15s,background .15s,transform .1s}
+.bottom-nav a svg{width:23px;height:23px}
+.bottom-nav a:active{transform:scale(.93)}
+.bottom-nav a.active{color:var(--brand)}
+.bottom-nav a.active svg{stroke:var(--brand)}
+.bottom-nav a.book-tab{color:#fff}
+.bottom-nav a.book-tab .book-circle{width:46px;height:46px;border-radius:50%;background:var(--brand);display:grid;place-items:center;margin-top:-22px;box-shadow:0 10px 24px rgba(154,74,34,.4);border:3px solid var(--bg)}
+.bottom-nav a.book-tab{color:var(--brand)}
+.bottom-nav a.book-tab svg{stroke:#fff}
+.fab-wa{position:fixed;right:16px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:69;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 32px rgba(31,170,85,.45);transition:transform .15s}
+.fab-wa:active{transform:scale(.92)}
+.fab-wa svg{width:28px;height:28px;fill:#fff}
+.bottom-bar{display:none!important}
+body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+footer{padding-bottom:40px}
+.chips{display:flex;gap:9px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:0 0 auto;text-decoration:none;font-size:14px;font-weight:600;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;transition:all .15s}
+.chips a:active{transform:scale(.96)}
+.chips a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+@media(max-width:639px){
+  header .nav{padding:9px 0}
+  .logo-mark{width:38px;height:38px}
+  .logo{font-size:19px}
+  .nav .btn.small{min-height:40px;padding:8px 16px}
+  .rooms{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:6px 20px 18px;margin-inline:-20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .rooms::-webkit-scrollbar{display:none}
+  .rooms .card{flex:0 0 84%;scroll-snap-align:start;border-radius:28px}
+  .card{border-radius:28px}
+  .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:6px 20px 16px;margin-inline:-20px;scrollbar-width:none}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery figure{flex:0 0 62%;scroll-snap-align:start;border-radius:24px}
+  .reviews{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:6px 20px 16px;margin-inline:-20px;scrollbar-width:none}
+  .reviews::-webkit-scrollbar{display:none}
+  .review{flex:0 0 86%;scroll-snap-align:start;border-radius:28px}
+  .btn:active{transform:scale(.98)}
+}
+@media(min-width:960px){
+  .bottom-nav,.fab-wa{display:none}
+  body{padding-bottom:0}
+}
