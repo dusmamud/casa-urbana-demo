@@ -8,7 +8,7 @@
 <meta name="description" content="Casa Urbana Homestay in Rukminigaon, Guwahati. Spacious 1, 2 and 3 BHK stays with AC, free Wi-Fi, fully equipped kitchen and parking. Book directly on WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,27 +21,41 @@
 </header>
 
 <div class="hero">
-  <img class="bg" src="photos/photo-01.jpg" alt="Casa Urbana living and dining space">
-  <div class="wrap hero-inner">
-    <div class="eyebrow">Rukminigaon · Guwahati</div>
-    <h1>Feel at home,<br>away from home.</h1>
-    <p><span class="stars">★★★★★</span> Guests praise our spacious rooms and shared kitchen. Book directly with us — no middleman, no extra commission.</p>
-    <div class="hero-cta">
-      <a class="btn wa" href="https://wa.me/918471883328?text=Hello%20Casa%20Urbana%2C%20I%20want%20to%20book%20a%20stay." target="_blank" rel="noopener">Book on WhatsApp</a>
-      <a class="btn ghost" href="rooms.html">See stay options</a>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="pill"><span class="dot"></span> Rukminigaon, Guwahati · <b>★ 5.0 rated</b></span>
+        <h1>Feel at <em>home,</em><br>away from home.</h1>
+        <p class="hero-sub">A warm, spacious homestay just off GS Road — 1, 2 and 3 BHK stays with a kitchen guests love, spotless rooms and a host who treats you like family.</p>
+        <div class="hero-cta">
+          <a class="btn wa" href="https://wa.me/918471883328?text=Hello%20Casa%20Urbana%2C%20I%20want%20to%20book%20a%20stay." target="_blank" rel="noopener">Book on WhatsApp</a>
+          <a class="btn ghost" href="rooms.html">See stay options</a>
+        </div>
+        <div class="proof">
+          <div class="avatars"><span style="background:#9a4a22">A</span><span style="background:#0e4232">P</span><span style="background:#c98a2d">D</span><span style="background:#7c3a19">+</span></div>
+          <div class="proof-text"><span class="stars">★★★★★</span><br><b>5.0 from 5 Google reviews</b> · Book direct, no commission</div>
+        </div>
+      </div>
+      <div class="collage">
+        <figure class="main"><img src="photos/photo-01.jpg" alt="Casa Urbana living and dining space"></figure>
+        <figure><img src="photos/photo-05.jpg" alt="Casa Urbana bedroom" loading="lazy"></figure>
+        <figure><img src="photos/photo-03.jpg" alt="Casa Urbana living room" loading="lazy"></figure>
+        <div class="rating-badge"><span class="num">5.0</span><span><span class="stars">★★★★★</span><small>5 guest reviews<br>on Google</small></span></div>
+      </div>
     </div>
-    <div class="hero-strip">
-      <div><b>5.0 ★</b><span>Guest rating</span></div>
-      <div><b>1–3 BHK</b><span>Stay options</span></div>
-      <div><b>Direct</b><span>No commission</span></div>
-    </div>
+    <form class="searchbar" id="searchForm" aria-label="Check availability">
+      <label>Check-in<input type="date" id="sCheckin" required></label>
+      <label>Check-out<input type="date" id="sCheckout" required></label>
+      <label>Guests<select id="sGuests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></label>
+      <button class="btn" type="submit">Check availability</button>
+    </form>
   </div>
 </div>
 
 <section id="stay">
   <div class="wrap">
     <div class="kicker">Stay options</div>
-    <h2>Choose your stay</h2>
+    <h2>Choose your <em>stay</em></h2>
     <p class="lead">From a cosy 1 BHK for couples to the entire apartment for families and groups — pick the space that fits your trip.</p>
     <div class="rooms">
       <article class="card"><div class="ph"><img src="photos/photo-05.jpg" alt="1 BHK bedroom" loading="lazy"></div><div class="body"><h3>1 BHK Stay</h3><p>Comfortable bedroom with living space. Perfect for couples and solo travellers.</p><div class="tags"><span>AC</span><span>Attached bath</span><span>Wi-Fi</span></div><div class="price-row"><div class="price">₹1,999<small>per night · sample price</small></div><a class="btn small" href="room.html?room=1bhk">View room</a></div></div></article>
@@ -57,7 +71,7 @@
   <div class="wrap">
     <div class="amen">
       <div class="kicker">Amenities</div>
-      <h2>Everything you need for a comfortable stay</h2>
+      <h2>Everything you need, <em>already here</em></h2>
       <p class="lead">Clean, well-maintained and welcoming — for couples, families and groups.</p>
       <div class="amen-grid">
         <div><b>Free Wi-Fi</b><span>Fast internet in all rooms</span></div>
@@ -78,7 +92,7 @@
     <div class="ph"><img src="photos/photo-03.jpg" alt="Casa Urbana living room" loading="lazy"></div>
     <div>
       <div class="kicker">Why Casa Urbana</div>
-      <h2>Why guests love staying here</h2>
+      <h2>Why guests love <em>staying here</em></h2>
       <p class="lead">Modern interiors, spacious rooms and warm hospitality in the heart of Guwahati — close to Six Mile, Khanapara and the city's best food and shopping.</p>
       <ul class="checks">
         <li>Spacious, spotless rooms with attached bathrooms</li>
@@ -94,7 +108,7 @@
 <section id="gallery" style="padding-top:0">
   <div class="wrap">
     <div class="kicker">Gallery</div>
-    <h2>Take a look inside</h2>
+    <h2>Take a look <em>inside</em></h2>
     <p class="lead">Real photos of Casa Urbana — living spaces, bedrooms, kitchen, bathrooms and balcony.</p>
     <div class="gallery" id="galleryGrid"></div>
   </div>
@@ -103,11 +117,11 @@
 <section style="padding-top:0">
   <div class="wrap">
     <div class="kicker">Guest reviews</div>
-    <h2>Loved by our guests</h2>
+    <h2>Loved by our <em>guests</em></h2>
     <div class="reviews">
-      <div class="review"><span class="stars">★★★★★</span><p>Spacious rooms and a shared kitchen that made our family stay so easy. Felt like home.</p><b>— Happy guest</b></div>
-      <div class="review"><span class="stars">★★★★★</span><p>Clean, comfortable and in a great location. The host was warm and helpful throughout.</p><b>— Happy guest</b></div>
-      <div class="review"><span class="stars">★★★★★</span><p>Perfect for our group trip. Plenty of space, peaceful area, and everything we needed.</p><b>— Happy guest</b></div>
+      <div class="review"><span class="stars">★★★★★</span><p>Spacious rooms and a shared kitchen that made our family stay so easy. Felt like home.</p><div class="reviewer"><span class="avatar" style="background:#9a4a22">G</span><span><b>Guest review</b><span>Family stay · Google</span></span></div></div>
+      <div class="review"><span class="stars">★★★★★</span><p>Clean, comfortable and in a great location. The host was warm and helpful throughout.</p><div class="reviewer"><span class="avatar" style="background:#0e4232">G</span><span><b>Guest review</b><span>Couple stay · Google</span></span></div></div>
+      <div class="review"><span class="stars">★★★★★</span><p>Perfect for our group trip. Plenty of space, peaceful area, and everything we needed.</p><div class="reviewer"><span class="avatar" style="background:#c98a2d">G</span><span><b>Guest review</b><span>Group stay · Google</span></span></div></div>
     </div>
   </div>
 </section>
@@ -115,7 +129,7 @@
 <section id="book" style="padding-top:0">
   <div class="wrap">
     <div class="kicker">Book direct</div>
-    <h2>Book your stay</h2>
+    <h2>Book your <em>stay</em></h2>
     <p class="lead">Tell us your dates and we will confirm availability on WhatsApp within a few hours.</p>
     <div class="book">
       <form id="bookForm">
@@ -146,7 +160,7 @@
   </div>
 </section>
 
-<section style="padding-top:0"><div class="wrap"><div class="amen" style="text-align:center"><h2>Check-in 12 PM · Check-out 11 AM</h2><p class="lead" style="margin:0 auto 20px">Pay at property · Government ID required · Free cancellation enquiry</p><a class="btn light" href="policies.html" style="background:#fff;color:var(--green2)">Read policies & FAQ</a></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="amen" style="text-align:center"><h2>Check-in 12 PM · Check-out 11 AM</h2><p class="lead" style="margin:0 auto 20px">Pay at property · Government ID required · Free cancellation enquiry</p><a class="btn light" href="policies.html" >Read policies & FAQ</a></div></div></section>
 <footer>
   <div class="logo">Casa Urbana<small>Homestay · Guwahati</small></div>
   <p>Feel at home, away from home · Rukminigaon, Guwahati</p>
@@ -178,6 +192,13 @@ document.getElementById('bookForm').addEventListener('submit',function(e){
   const guests=document.getElementById('guests').value;
   const text='Hello Casa Urbana, I am '+name+'. I want to book the '+opt+' for '+guests+' from '+ci+' to '+co+'. Please confirm availability and price.';
   window.open('https://wa.me/918471883328?text='+encodeURIComponent(text),'_blank');
+});
+document.getElementById('searchForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const ci=document.getElementById('sCheckin').value;
+  const co=document.getElementById('sCheckout').value;
+  const g=document.getElementById('sGuests').value;
+  window.location.href='booking.html?checkin='+encodeURIComponent(ci)+'&checkout='+encodeURIComponent(co)+'&guests='+encodeURIComponent(g);
 });
 </script>
 </body>
