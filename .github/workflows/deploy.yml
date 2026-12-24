@@ -15,7 +15,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages project create casa-urbana-demo --production-branch main
+          command: pages project create casa-urbana-kumbuild --production-branch main
         continue-on-error: true
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
