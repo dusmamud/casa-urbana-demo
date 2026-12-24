@@ -10,6 +10,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Casa Urbana Homestay">
+<meta property="og:title" content="Casa Urbana Homestay — Rukminigaon, Guwahati">
+<meta property="og:description" content="5.0 rated homestay in Rukminigaon, Guwahati. Spacious 1, 2 and 3 BHK stays with AC, free Wi-Fi, kitchen and parking. Book direct on WhatsApp.">
+<meta property="og:url" content="https://casa-urbana-kumbuild.pages.dev/">
+<meta property="og:image" content="https://casa-urbana-kumbuild.pages.dev/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Casa Urbana Homestay — Rukminigaon, Guwahati">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Casa Urbana Homestay — Rukminigaon, Guwahati">
+<meta name="twitter:description" content="5.0 rated homestay in Rukminigaon, Guwahati. Spacious 1, 2 and 3 BHK stays with AC, free Wi-Fi, kitchen and parking. Book direct on WhatsApp.">
+<meta name="twitter:image" content="https://casa-urbana-kumbuild.pages.dev/og/home.png">
+<meta name="theme-color" content="#14332a">
+<link rel="canonical" href="https://casa-urbana-kumbuild.pages.dev/">
 </head>
 <body>
 <header>
@@ -46,7 +61,7 @@
     <form class="searchbar" id="searchForm" aria-label="Check availability">
       <label>Check-in<input type="date" id="sCheckin" required></label>
       <label>Check-out<input type="date" id="sCheckout" required></label>
-      <label>Guests<select id="sGuests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></label>
+      <label>Guests<select id="sGuests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6+ guests</option></select></label>
       <button class="btn" type="submit">Check availability</button>
     </form>
   </div>
@@ -143,7 +158,7 @@
             <select id="option"><option>1 BHK Stay</option><option>2 BHK Stay</option><option>3 BHK Stay</option><option>Entire Apartment</option></select>
           </label>
           <label>Guests
-            <select id="guests"><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select>
+            <select id="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6+ guests</option></select>
           </label>
         </div>
         <button class="btn wa" type="submit">Send booking request on WhatsApp</button>
@@ -162,7 +177,7 @@
 
 <section style="padding-top:0"><div class="wrap"><div class="amen" style="text-align:center"><h2>Check-in 12 PM · Check-out 11 AM</h2><p class="lead" style="margin:0 auto 20px">Pay at property · Government ID required · Free cancellation enquiry</p><a class="btn light" href="policies.html" >Read policies & FAQ</a></div></div></section>
 <footer>
-  <img src="logo.svg" alt="" width="52" height="52" style="display:block;margin:0 auto 14px;border-radius:15px">
+  <img src="logo.svg" alt="Casa Urbana logo" width="52" height="52" style="display:block;margin:0 auto 14px;border-radius:15px">
   <div class="logo">Casa Urbana<small>Homestay · Guwahati</small></div>
   <p>Feel at home, away from home · Rukminigaon, Guwahati</p>
   <span class="demo-tag">Free demo by Kumbuild · sample pricing shown</span>
@@ -188,6 +203,7 @@ document.getElementById('bookForm').addEventListener('submit',function(e){
   const co=document.getElementById('checkout').value;
   const opt=document.getElementById('option').value;
   const guests=document.getElementById('guests').value;
+  if(!ci||!co||new Date(co)<=new Date(ci)){alert('Please select valid check-in and check-out dates.');return;}
   const text='Hello Casa Urbana, I am '+name+'. I want to book the '+opt+' for '+guests+' from '+ci+' to '+co+'. Please confirm availability and price.';
   window.open('https://wa.me/918471883328?text='+encodeURIComponent(text),'_blank');
 });
@@ -196,6 +212,7 @@ document.getElementById('searchForm').addEventListener('submit',function(e){
   const ci=document.getElementById('sCheckin').value;
   const co=document.getElementById('sCheckout').value;
   const g=document.getElementById('sGuests').value;
+  if(ci&&co&&new Date(co)<=new Date(ci)){alert('Check-out date must be after check-in date.');return;}
   window.location.href='booking.html?checkin='+encodeURIComponent(ci)+'&checkout='+encodeURIComponent(co)+'&guests='+encodeURIComponent(g);
 });
 </script>
