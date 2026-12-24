@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Book — Casa Urbana Homestay Guwahati</title><meta name="description" content="Book Casa Urbana Homestay directly on WhatsApp. Pay at property."><link rel="icon" href="logo.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><header><div class="wrap nav"><a class="logo-wrap" href="index.html"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#17211d"/><path d="M14 34 L32 17 L50 34" fill="none" stroke="#d98a4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 32 V47 H43 V32" fill="none" stroke="#fbf7f0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="40" r="3.5" fill="#d98a4b"/></svg><span class="logo">Casa Urbana<small>Homestay · Guwahati</small></span></a><nav><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="gallery.html">Gallery</a><a href="policies.html">Policies</a><a href="booking.html">Book</a></nav><a class="btn small" href="booking.html">Book direct</a></div></header><div class="page-hero"><div class="wrap"><div class="breadcrumb"><a href="index.html">Home</a> / Book</div><h1>Book your stay</h1><p>Pick your dates and stay option. We confirm availability on WhatsApp — pay at the property, no advance needed to enquire.</p></div></div>
+<section><div class="wrap">
+<div class="steps"><div class="step"><b>Step 1</b><p>Choose dates, stay option and guests.</p></div><div class="step"><b>Step 2</b><p>Send the request on WhatsApp in one tap.</p></div><div class="step"><b>Step 3</b><p>We confirm availability and final price.</p></div></div>
+<div class="book">
+<form id="bookForm">
+<label>Your name<input id="name" required placeholder="Full name" autocomplete="name"></label>
+<label>Phone / WhatsApp<input id="phone" type="tel" required placeholder="Your mobile number" autocomplete="tel"></label>
+<div class="two"><label>Check-in<input id="checkin" type="date" required></label><label>Check-out<input id="checkout" type="date" required></label></div>
+<div class="two"><label>Stay option<select id="option"><option value="1bhk">1 BHK Stay</option><option value="2bhk">2 BHK Stay</option><option value="3bhk">3 BHK Stay</option><option value="entire">Entire Apartment</option></select></label>
+<label>Guests<select id="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6+ guests</option></select></label></div>
+<label>Special request (optional)<input id="request" placeholder="Early check-in, extra bed, etc."></label>
+<button class="btn wa" type="submit">Send booking request on WhatsApp</button>
+<p class="note" style="margin:0">No advance payment needed to enquire. Pay at property.</p>
+</form>
+<div>
+<div class="summary-box"><b style="color:var(--green2)">Price summary</b><div class="row"><span id="sumRoom">1 BHK Stay</span><span id="sumNight">₹1,999 / night</span></div><div class="row"><span>Nights</span><span id="sumNights">—</span></div><div class="row total"><span>Estimated total</span><span id="sumTotal">Select dates</span></div><p style="color:var(--muted);font-size:13px">Sample pricing for demo. Taxes and final price confirmed by Casa Urbana on WhatsApp.</p></div>
+<div class="contact-card" style="margin-top:18px"><h3>Need help booking?</h3><p>Call or WhatsApp us and we will help you pick the right stay.</p><p><strong>+91 84718 83328</strong></p><p>Check-in from 12:00 PM · Check-out by 11:00 AM</p></div>
+</div></div></div></section><footer><div class="logo">Casa Urbana<small>Homestay · Guwahati</small></div><p>House No. 7, Ghanakanta Kumar Path, Rukminigaon, Guwahati, Assam 781022</p><p style="margin-top:6px">Phone / WhatsApp: <a href="tel:+918471883328">+91 84718 83328</a></p><p style="margin-top:12px"><a href="rooms.html">Rooms</a> · <a href="booking.html">Book</a> · <a href="gallery.html">Gallery</a> · <a href="policies.html">Policies</a></p><span class="demo-tag">Free demo by Kumbuild · sample pricing shown</span></footer>
+<div class="bottom-bar"><a class="btn" href="tel:+918471883328">Call us</a><a class="btn wa" href="https://wa.me/918471883328?text=Hello%20Casa%20Urbana%2C%20I%20want%20to%20book%20a%20stay." target="_blank" rel="noopener">Book on WhatsApp</a></div><script>
+const PRICES={"1bhk":["1 BHK Stay",1999],"2bhk":["2 BHK Stay",3499],"3bhk":["3 BHK Stay",4999],"entire":["Entire Apartment",5999]};
+const opt=document.getElementById("option"),ci=document.getElementById("checkin"),co=document.getElementById("checkout");
+const pre=new URLSearchParams(location.search).get("room"); if(pre&&PRICES[pre])opt.value=pre;
+const today=new Date();const iso=d=>d.toISOString().slice(0,10);
+ci.min=iso(today);co.min=iso(new Date(today.getTime()+86400000));
+function update(){
+ const [name,price]=PRICES[opt.value];
+ document.getElementById("sumRoom").textContent=name;
+ document.getElementById("sumNight").textContent="₹"+price.toLocaleString("en-IN")+" / night";
+ let nights=0;
+ if(ci.value&&co.value){nights=Math.round((new Date(co.value)-new Date(ci.value))/86400000);}
+ document.getElementById("sumNights").textContent=nights>0?nights:"—";
+ document.getElementById("sumTotal").textContent=nights>0?"₹"+(price*nights).toLocaleString("en-IN"):"Select dates";
+ return nights;
+}
+[opt,ci,co].forEach(el=>el.addEventListener("change",update));update();
+document.getElementById("bookForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const nights=update();
+ if(nights<=0){alert("Please select valid check-in and check-out dates.");return;}
+ const [name,price]=PRICES[opt.value];
+ const text="Hello Casa Urbana, I am "+document.getElementById("name").value.trim()+". I want to book the "+name+" for "+document.getElementById("guests").value+" from "+ci.value+" to "+co.value+" ("+nights+" night"+(nights>1?"s":"")+"). Estimated total ₹"+(price*nights).toLocaleString("en-IN")+". My number is "+document.getElementById("phone").value.trim()+"."+(document.getElementById("request").value.trim()?" Request: "+document.getElementById("request").value.trim()+".":"")+" Please confirm availability and final price.";
+ window.open("https://wa.me/918471883328?text="+encodeURIComponent(text),"_blank");
+});
+</script></body></html>

@@ -3,156 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="logo.svg">
 <title>Casa Urbana Homestay — Rukminigaon, Guwahati</title>
 <meta name="description" content="Casa Urbana Homestay in Rukminigaon, Guwahati. Spacious 1, 2 and 3 BHK stays with AC, free Wi-Fi, fully equipped kitchen and parking. Book directly on WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --green:#0e4d3a;--green2:#09382a;--cream:#fbf7f0;--sand:#f1e7d7;--ink:#1d2b26;
-  --muted:#5c6d66;--gold:#c08a2d;--wa:#1faa55;--radius:18px;
-  --shadow:0 12px 32px rgba(20,45,36,.10);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;overflow-x:hidden}
-img{max-width:100%}
-a{color:inherit}
-h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:600}
-.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
-
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(251,247,240,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--sand)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
-.logo{font-family:Fraunces,Georgia,serif;font-size:21px;line-height:1.1;color:var(--green2);white-space:nowrap}
-.logo small{display:block;font-family:Inter,sans-serif;font-size:10px;letter-spacing:2.6px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-top:2px}
-.nav nav{display:none;gap:26px;font-size:15px;font-weight:500}
-.nav nav a{text-decoration:none;color:var(--muted)}
-.nav nav a:hover{color:var(--green)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px;border:0;cursor:pointer;font-size:15px;font-family:inherit;min-height:48px}
-.btn:hover{background:var(--green2)}
-.btn.wa{background:var(--wa)}
-.btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(4px)}
-.btn.small{padding:10px 18px;min-height:42px;font-size:14px;white-space:nowrap}
-
-/* hero */
-.hero{position:relative;color:#fff;isolation:isolate}
-.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;z-index:-2}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,38,29,.30) 0%,rgba(7,38,29,.18) 38%,rgba(7,38,29,.82) 100%)}
-.hero-inner{padding:88px 0 34px;display:flex;flex-direction:column;justify-content:flex-end;min-height:min(640px,86svh)}
-.eyebrow{letter-spacing:2.6px;text-transform:uppercase;font-size:11px;font-weight:700;color:#f0d49a}
-.hero h1{font-size:clamp(38px,9vw,68px);line-height:1.05;margin:10px 0 12px;max-width:720px}
-.hero p{font-size:16px;max-width:560px;color:#eef4f0}
-.stars{color:#f6c453;letter-spacing:2px;white-space:nowrap}
-.hero-cta{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
-.hero-cta .btn{width:100%}
-.hero-strip{margin-top:26px;background:rgba(255,255,255,.96);color:var(--ink);border-radius:16px;padding:14px 16px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;box-shadow:var(--shadow)}
-.hero-strip b{display:block;font-size:16px;color:var(--green2)}
-.hero-strip span{font-size:11.5px;color:var(--muted);line-height:1.3;display:block}
-
-/* sections */
-section{padding:52px 0}
-h2{font-size:clamp(27px,6vw,40px);color:var(--green2);line-height:1.15;margin-bottom:10px}
-.lead{color:var(--muted);max-width:640px;font-size:16px}
-.kicker{letter-spacing:2.4px;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--gold);margin-bottom:8px}
-
-/* rooms */
-.rooms{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px}
-.card{background:#fff;border:1px solid var(--sand);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
-.card .ph{aspect-ratio:4/3;overflow:hidden}
-.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
-.card .body{padding:18px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:21px;color:var(--green2);margin-bottom:5px}
-.card p{color:var(--muted);font-size:14.5px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.tags span{font-size:12px;font-weight:600;color:var(--green);background:#e7f0eb;border-radius:999px;padding:4px 10px}
-.price-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:16px}
-.price{font-weight:800;color:var(--green);font-size:20px}
-.price small{display:block;color:var(--muted);font-weight:500;font-size:12px}
-.note{font-size:13px;color:var(--muted);text-align:center;margin-top:18px}
-
-/* amenities */
-.amen{background:var(--green2);color:#e8f1ec;border-radius:24px;padding:34px 22px}
-.amen h2{color:#fff}
-.amen .lead{color:#c4d8cf}
-.amen-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
-.amen-grid div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:14px;padding:14px}
-.amen-grid b{display:block;color:#f0d49a;font-size:14.5px;margin-bottom:3px}
-.amen-grid span{font-size:13px;color:#d5e4dc;line-height:1.4;display:block}
-
-/* split */
-.split{display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
-.split .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/3}
-.split .ph img{width:100%;height:100%;object-fit:cover;display:block}
-.checks{list-style:none;margin-top:16px;display:grid;gap:11px;color:var(--muted);font-size:15px}
-.checks li{padding-left:28px;position:relative}
-.checks li::before{content:"✓";position:absolute;left:0;top:0;width:19px;height:19px;border-radius:50%;background:#e7f0eb;color:var(--green);font-weight:800;font-size:12px;display:grid;place-items:center}
-
-/* gallery */
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
-.gallery figure{border-radius:14px;overflow:hidden;aspect-ratio:3/4}
-.gallery img{width:100%;height:100%;object-fit:cover;display:block}
-
-/* reviews */
-.reviews{display:grid;grid-template-columns:1fr;gap:14px;margin-top:26px}
-.review{background:#fff;border:1px solid var(--sand);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
-.review p{color:var(--muted);font-size:15px;margin-top:8px}
-.review b{font-size:14px;color:var(--green2)}
-
-/* booking */
-.book{display:grid;grid-template-columns:1fr;gap:18px;margin-top:26px;align-items:start}
-form{background:#fff;border:1px solid var(--sand);border-radius:22px;padding:22px;display:grid;gap:13px;box-shadow:var(--shadow)}
-label{font-size:13px;font-weight:700;color:var(--muted);display:grid;gap:6px}
-input,select{font-family:inherit;font-size:16px;padding:13px 14px;border:1px solid #ddd2bd;border-radius:12px;width:100%;background:#fff;color:var(--ink);min-height:50px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-form .btn{width:100%}
-.contact-card{background:var(--sand);border-radius:22px;padding:24px}
-.contact-card h3{font-size:23px;color:var(--green2);margin-bottom:10px}
-.contact-card p{color:var(--muted);margin-bottom:9px;font-size:15px}
-.contact-card .btn{margin-top:8px}
-
-footer{background:var(--green2);color:#c4d8cf;text-align:center;padding:40px 20px 110px;font-size:14px}
-footer .logo{color:#fff;font-size:24px;margin-bottom:8px}
-footer .logo small{color:#f0d49a}
-
-/* mobile bottom bar */
-.bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.97);border-top:1px solid var(--sand);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1.4fr;gap:10px}
-.bottom-bar .btn{width:100%}
-.demo-tag{display:inline-block;background:rgba(29,43,38,.08);color:var(--muted);font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;margin-top:14px}
-
-/* tablet */
-@media(min-width:640px){
-  .hero-cta{grid-template-columns:auto auto;justify-content:start}
-  .hero-cta .btn{width:auto}
-  .rooms{grid-template-columns:1fr 1fr}
-  .gallery{grid-template-columns:repeat(3,1fr)}
-  .reviews{grid-template-columns:repeat(3,1fr)}
-  .amen{padding:44px 36px}
-  .amen-grid{grid-template-columns:repeat(4,1fr)}
-}
-/* desktop */
-@media(min-width:960px){
-  .nav nav{display:flex}
-  section{padding:76px 0}
-  .hero-inner{padding:120px 0 44px;min-height:720px}
-  .hero-strip{max-width:640px}
-  .rooms{grid-template-columns:repeat(4,1fr)}
-  .split{grid-template-columns:1.05fr .95fr;gap:44px}
-  .split .ph{aspect-ratio:auto;height:480px}
-  .gallery{grid-template-columns:repeat(4,1fr);gap:14px}
-  .book{grid-template-columns:1.1fr .9fr;gap:28px}
-  .bottom-bar{display:none}
-  footer{padding-bottom:44px}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <div class="logo">Casa Urbana<small>Homestay · Guwahati</small></div>
-    <nav><a href="#stay">Stay options</a><a href="#amenities">Amenities</a><a href="#gallery">Gallery</a><a href="#location">Location</a></nav>
-    <a class="btn small" href="#book">Book direct</a>
+    <a class="logo-wrap" href="index.html"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect class="logo-mark" rx="14" fill="#17211d"/><path d="M14 34 L32 17 L50 34" fill="none" stroke="#d98a4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 32 V47 H43 V32" fill="none" stroke="#fbf7f0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="40" r="3.5" fill="#d98a4b"/></svg><span class="logo">Casa Urbana<small>Homestay · Guwahati</small></span></a>
+    <nav><a href="rooms.html">Rooms</a><a href="gallery.html">Gallery</a><a href="policies.html">Policies</a><a href="booking.html">Book</a></nav>
+    <a class="btn small" href="booking.html">Book direct</a>
   </div>
 </header>
 
@@ -164,7 +28,7 @@ footer .logo small{color:#f0d49a}
     <p><span class="stars">★★★★★</span> Guests praise our spacious rooms and shared kitchen. Book directly with us — no middleman, no extra commission.</p>
     <div class="hero-cta">
       <a class="btn wa" href="https://wa.me/918471883328?text=Hello%20Casa%20Urbana%2C%20I%20want%20to%20book%20a%20stay." target="_blank" rel="noopener">Book on WhatsApp</a>
-      <a class="btn ghost" href="#stay">See stay options</a>
+      <a class="btn ghost" href="rooms.html">See stay options</a>
     </div>
     <div class="hero-strip">
       <div><b>5.0 ★</b><span>Guest rating</span></div>
@@ -180,10 +44,10 @@ footer .logo small{color:#f0d49a}
     <h2>Choose your stay</h2>
     <p class="lead">From a cosy 1 BHK for couples to the entire apartment for families and groups — pick the space that fits your trip.</p>
     <div class="rooms">
-      <article class="card"><div class="ph"><img src="photos/photo-05.jpg" alt="1 BHK bedroom" loading="lazy"></div><div class="body"><h3>1 BHK Stay</h3><p>Comfortable bedroom with living space. Perfect for couples and solo travellers.</p><div class="tags"><span>AC</span><span>Attached bath</span><span>Wi-Fi</span></div><div class="price-row"><div class="price">₹1,999<small>per night · sample price</small></div><a class="btn small" href="#book">Book</a></div></div></article>
-      <article class="card"><div class="ph"><img src="photos/photo-06.jpg" alt="2 BHK bedroom" loading="lazy"></div><div class="body"><h3>2 BHK Stay</h3><p>Two spacious bedrooms, living and dining area, and a fully equipped kitchen. Great for small families.</p><div class="tags"><span>2 bedrooms</span><span>Kitchen</span><span>Wi-Fi</span></div><div class="price-row"><div class="price">₹3,499<small>per night · sample price</small></div><a class="btn small" href="#book">Book</a></div></div></article>
-      <article class="card"><div class="ph"><img src="photos/photo-07.jpg" alt="3 BHK bedroom" loading="lazy"></div><div class="body"><h3>3 BHK Stay</h3><p>Three bedrooms, two bathrooms, balcony and plenty of room to relax together.</p><div class="tags"><span>3 bedrooms</span><span>Balcony</span><span>2 baths</span></div><div class="price-row"><div class="price">₹4,999<small>per night · sample price</small></div><a class="btn small" href="#book">Book</a></div></div></article>
-      <article class="card"><div class="ph"><img src="photos/photo-12.jpg" alt="Entire apartment living room" loading="lazy"></div><div class="body"><h3>Entire Apartment</h3><p>The complete home to yourselves — living room, dining, kitchen, balcony and all bedrooms.</p><div class="tags"><span>Full home</span><span>Kitchen</span><span>Parking</span></div><div class="price-row"><div class="price">₹5,999<small>per night · sample price</small></div><a class="btn small" href="#book">Book</a></div></div></article>
+      <article class="card"><div class="ph"><img src="photos/photo-05.jpg" alt="1 BHK bedroom" loading="lazy"></div><div class="body"><h3>1 BHK Stay</h3><p>Comfortable bedroom with living space. Perfect for couples and solo travellers.</p><div class="tags"><span>AC</span><span>Attached bath</span><span>Wi-Fi</span></div><div class="price-row"><div class="price">₹1,999<small>per night · sample price</small></div><a class="btn small" href="room.html?room=1bhk">View room</a></div></div></article>
+      <article class="card"><div class="ph"><img src="photos/photo-06.jpg" alt="2 BHK bedroom" loading="lazy"></div><div class="body"><h3>2 BHK Stay</h3><p>Two spacious bedrooms, living and dining area, and a fully equipped kitchen. Great for small families.</p><div class="tags"><span>2 bedrooms</span><span>Kitchen</span><span>Wi-Fi</span></div><div class="price-row"><div class="price">₹3,499<small>per night · sample price</small></div><a class="btn small" href="room.html?room=2bhk">View room</a></div></div></article>
+      <article class="card"><div class="ph"><img src="photos/photo-07.jpg" alt="3 BHK bedroom" loading="lazy"></div><div class="body"><h3>3 BHK Stay</h3><p>Three bedrooms, two bathrooms, balcony and plenty of room to relax together.</p><div class="tags"><span>3 bedrooms</span><span>Balcony</span><span>2 baths</span></div><div class="price-row"><div class="price">₹4,999<small>per night · sample price</small></div><a class="btn small" href="room.html?room=3bhk">View room</a></div></div></article>
+      <article class="card"><div class="ph"><img src="photos/photo-12.jpg" alt="Entire apartment living room" loading="lazy"></div><div class="body"><h3>Entire Apartment</h3><p>The complete home to yourselves — living room, dining, kitchen, balcony and all bedrooms.</p><div class="tags"><span>Full home</span><span>Kitchen</span><span>Parking</span></div><div class="price-row"><div class="price">₹5,999<small>per night · sample price</small></div><a class="btn small" href="room.html?room=entire">View room</a></div></div></article>
     </div>
     <p class="note">Demo website — prices shown are sample prices. Final prices will be updated by Casa Urbana.</p>
   </div>
@@ -282,6 +146,7 @@ footer .logo small{color:#f0d49a}
   </div>
 </section>
 
+<section style="padding-top:0"><div class="wrap"><div class="amen" style="text-align:center"><h2>Check-in 12 PM · Check-out 11 AM</h2><p class="lead" style="margin:0 auto 20px">Pay at property · Government ID required · Free cancellation enquiry</p><a class="btn light" href="policies.html" style="background:#fff;color:var(--green2)">Read policies & FAQ</a></div></div></section>
 <footer>
   <div class="logo">Casa Urbana<small>Homestay · Guwahati</small></div>
   <p>Feel at home, away from home · Rukminigaon, Guwahati</p>
